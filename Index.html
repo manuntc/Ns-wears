@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NS Wears - Admin</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>NS Wears Admin</h1>
+    <p>Add products with size + stock + image</p>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>Add Product</h2>
+
+      <form id="productForm">
+        <div class="grid">
+          <div>
+            <label>Product Name</label>
+            <input type="text" id="name" required placeholder="Kurta Set"/>
+          </div>
+
+          <div>
+            <label>Price (NPR)</label>
+            <input type="number" id="price" required placeholder="1299"/>
+          </div>
+
+          <div>
+            <label>Category</label>
+            <input type="text" id="category" placeholder="Summer / New Arrival"/>
+          </div>
+
+          <div>
+            <label>Cloth ID (Manual)</label>
+            <input type="text" id="clothId" required placeholder="MDS-001"/>
+          </div>
+        </div>
+
+        <h3>Sizes & Stock</h3>
+
+        <div class="sizes">
+          <div class="sizeRow">
+            <label>S</label>
+            <input type="number" id="stockS" value="0" min="0"/>
+          </div>
+          <div class="sizeRow">
+            <label>M</label>
+            <input type="number" id="stockM" value="0" min="0"/>
+          </div>
+          <div class="sizeRow">
+            <label>L</label>
+            <input type="number" id="stockL" value="0" min="0"/>
+          </div>
+          <div class="sizeRow">
+            <label>XL</label>
+            <input type="number" id="stockXL" value="0" min="0"/>
+          </div>
+          <div class="sizeRow">
+            <label>XXL</label>
+            <input type="number" id="stockXXL" value="0" min="0"/>
+          </div>
+        </div>
+
+        <label>Product Image</label>
+        <input type="file" id="image" accept="image/*"/>
+
+        <button type="submit" class="btn">Add Product</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Products List</h2>
+      <div id="productsList" class="products"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
